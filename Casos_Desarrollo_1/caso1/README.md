@@ -1,0 +1,1 @@
+Carpeta caso1 creada para el taller nota primer corte.
